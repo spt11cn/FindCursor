@@ -1,0 +1,30 @@
+# 构建产物
+build/
+dist/
+*.spec.bak
+
+# 工具/项目元数据
+.workbuddy/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 开发期验证用的临时素材（录屏、抓帧图）
+powertoys_findmouse.mp4
+powertoys_timeline.png
+anim_frames.png
+animation_grid.png
+alpha_edge_zoom.png
+shrink_frames.png
+expand_out_frames.png
+settings_speed_preview.png
+edge_full.png
+edge_zoom.png
+anim_test.mp4
+anim_grid.png
+shot_*.png
+
+# 系统文件
+Thumbs.db
+desktop.ini
